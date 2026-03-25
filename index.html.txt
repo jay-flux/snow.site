@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SNOW</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="background:#020617;color:white;text-align:center;font-family:Arial;">
+
+<h1>❄ SNOW</h1>
+<p>Premium Digital Store</p>
+
+<br>
+
+<a href="https://discord.gg/vh6yfadj" target="_blank">
+  Join Discord
+</a>
+
+<br><br>
+
+<button onclick="alert('Payments coming soon')">
+  Buy Product - $20
+</button>
+
+</body>
+</html>
